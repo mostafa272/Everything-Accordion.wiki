@@ -1,4 +1,5 @@
-Welcome to the Everything-Accordion wiki!                                  
+![Everything Accordion](https://github.com/mostafa272/Everything-Accordion/blob/master/banner-772x250.png)                         
+Welcome to the Everything-Accordion wiki!                                                         
 The **Everything Accordion** is a simple widget that shows wordpress widgets, posts and pages in an pretty accordion. It enables you to control:                                          
 
    1. displaying the widgets                                            
